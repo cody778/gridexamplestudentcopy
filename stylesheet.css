@@ -77,3 +77,42 @@ body {
       "footer footer";
   }
 }
+
+
+/*--- Form Controls ---*/
+.form-control {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  
+}
+.form-control:required {
+  border-left: 3px solid #dc3545;
+}
+
+.form-control:valid {
+  border-left: 3px solid #28a745;
+}
+
+.form-control:focus {
+  border-color: #007BFF;
+  outline: none; /* Remove default border */
+}
+
+.label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+
+.button {
+  background-color: bisque;
+  color: black;
+  padding: 10px 15px;
+  border: 3px solid #ff7e5f;
+  border-radius: 4px;
+  cursor: pointer;
+}

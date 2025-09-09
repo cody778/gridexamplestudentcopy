@@ -10,9 +10,9 @@
     <header class="myheader"><h1>My portfolio</h1></header>
     <aside class="mysidebar"><img src="images/woman.jpg" alt="Circular woman" class="circular-image">
         <nav>
-            <p class="linkpara"><a href="index.html" class="link currentlink">Home</a></p>
+            <p class="linkpara"><a href="index.html" class="link">Home</a></p>
             <p class="linkpara"><a href="gallery.html" class="link">Gallery</a></p>
-            <p class="linkpara"><a href="contact.html" class="link">Contact Me</a></p>
+            <p class="linkpara"><a href="contact.html" class="link currentlink">Contact Me</a></p>
         </nav>    
     </aside>
     <main class="mymain">
@@ -20,6 +20,17 @@
             <h2>Contact Me</h2>
             <p>If you would like to get in touch, please fill out the form below:</p>
             
+            <form class="contact-form">
+                <label class="label" for="name">Name:</label>
+                <input type="text" class="form-control" id="name" name="name" required><br>
+                
+                <label class="label" for="email">Email:</label>
+                <input type="email" class="form-control" id="email" name="email" required><br>
+                
+                <label class="label" for="message">Message:</label>
+                <textarea id="message" class="form-control" name="message" rows="4" required></textarea>
+                
+                <button class="button" type="submit">Submit</button>
 
         </section>
     </main>
